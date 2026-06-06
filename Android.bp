@@ -41,7 +41,6 @@ java_plugin {
         "auto_value_annotations",
         "error_prone_annotations",
         "guava",
-        "ConnectedAppsSDK_Annotations",
         "ConnectedAppsSDK_Test_Annotations",
     ],
     srcs: [
